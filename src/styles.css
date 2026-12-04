@@ -299,3 +299,12 @@ h1, h2 { margin: 0; }
 .note-treat { display: flex; gap: 10px; align-items: flex-start; margin-top: 6px; font-size: 14px; }
 .note-kid { color: var(--muted); }
 .stamp-treat { line-height: 1.25; }
+
+/* ---------- Globe style test ---------- */
+.globe-wrap.look-clay { background: radial-gradient(circle at 50% 42%, #f2f9ff 0%, #cfe8ff 45%, #9fcdf3 100%); }
+.look-switch {
+  position: fixed; z-index: 30; left: 0; top: 50%; transform: translateY(-50%);
+  padding: 8px 10px 8px 8px; border: 0; border-radius: 0 14px 14px 0;
+  background: rgba(255, 255, 255, 0.9); color: var(--ink); font-size: 13px; font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18); writing-mode: vertical-rl; text-orientation: mixed;
+}

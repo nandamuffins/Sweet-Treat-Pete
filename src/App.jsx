@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import GlobeView, { NORTH_POLE } from './components/GlobeView.jsx';
+import GlobeView, { LookSwitch, NORTH_POLE } from './components/GlobeView.jsx';
 import { COUNTRIES, LEGS, buildQuiz, byId, legOf, treatsFor, worldName } from './game/content.js';
 import { TopBar } from './components/ui.jsx';
 import Intro from './screens/Intro.jsx';
@@ -319,6 +319,7 @@ export default function App() {
         onCountryTap={onCountryTap}
         onOceanTap={onOceanTap}
       />
+      <LookSwitch />
 
       {screen !== 'intro' && !(screen === 'treat' && !wide) && (
         <TopBar count={doneIds.size} total={TOTAL} onHome={() => { leaveTreatHistory(); go('pick'); }} onShelf={() => { leaveTreatHistory(); go('shelf'); }} />

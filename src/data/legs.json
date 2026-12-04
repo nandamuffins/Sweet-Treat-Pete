@@ -1,0 +1,23 @@
+[
+  {
+    "id": "islands",
+    "name": "The islands",
+    "flyTo": "Fly to the islands",
+    "countries": ["608", "360", "626"],
+    "view": { "lat": 2, "lng": 120, "altitude": 1.5 }
+  },
+  {
+    "id": "peninsula",
+    "name": "The peninsula",
+    "flyTo": "Fly to the peninsula",
+    "countries": ["764", "458", "702", "096"],
+    "view": { "lat": 7, "lng": 106, "altitude": 1.25 }
+  },
+  {
+    "id": "mainland",
+    "name": "The mainland",
+    "flyTo": "Fly to the mainland",
+    "countries": ["104", "418", "116", "704"],
+    "view": { "lat": 17, "lng": 101, "altitude": 1.15 }
+  }
+]

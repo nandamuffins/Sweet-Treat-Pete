@@ -1,0 +1,995 @@
+[
+  {
+    "id": "608",
+    "name": "Philippines",
+    "flag": "🇵🇭",
+    "lat": 12.5,
+    "lng": 122.5,
+    "tagline": "More than 7,000 islands",
+    "tapHint": "It's a chain of islands east of Vietnam.",
+    "treats": [
+      {
+        "name": "Halo-halo",
+        "emoji": "🍨",
+        "image": null,
+        "kid": "A tall glass of shaved ice piled with sweet beans, jellies, fruit, milk, leche flan and purple ube, all mixed together.",
+        "facts": [
+          "\"Halo-halo\" loosely means \"mix-mix\" in Tagalog.",
+          "It grew from kakigori, a Japanese shaved-ice snack sold in the Philippines before World War II."
+        ],
+        "sources": [
+          "https://www.sbs.com.au/language/filipino/en/article/beating-the-heat-and-more-how-well-do-you-know-your-halo-halo/vmebloj2s",
+          "https://guide.michelin.com/us/en/article/features/must-try-filipino-desserts-and-where-to-enjoy-them-in-the-philippines"
+        ]
+      },
+      {
+        "name": "Leche flan",
+        "emoji": "🍮",
+        "image": null,
+        "kid": "A smooth, wobbly custard with a shiny caramel top.",
+        "facts": [
+          "It dates from Spanish colonial times, when egg whites went into the mortar for stone churches and the leftover yolks went into flan.",
+          "It is steamed in oval tin molds called llaneras."
+        ],
+        "sources": [
+          "https://guide.michelin.com/us/en/article/features/must-try-filipino-desserts-and-where-to-enjoy-them-in-the-philippines"
+        ]
+      },
+      {
+        "name": "Ube halaya",
+        "emoji": "🟣",
+        "image": null,
+        "kid": "A sweet, bright purple jam made from purple yam.",
+        "facts": [
+          "Ube is a purple yam native to the Philippines.",
+          "Its flavor is often compared to vanilla with a nuttier finish."
+        ],
+        "sources": [
+          "https://guide.michelin.com/us/en/article/features/must-try-filipino-desserts-and-where-to-enjoy-them-in-the-philippines"
+        ]
+      },
+      {
+        "name": "Turon",
+        "emoji": "🍌",
+        "image": null,
+        "kid": "A crispy fried banana roll coated in caramelized brown sugar.",
+        "facts": [
+          "Ripe saba bananas, sometimes with jackfruit, are wrapped in spring-roll paper and fried.",
+          "It is a cheap afternoon snack sold at roadside stalls."
+        ],
+        "sources": [
+          "https://guide.michelin.com/us/en/article/features/must-try-filipino-desserts-and-where-to-enjoy-them-in-the-philippines"
+        ]
+      },
+      {
+        "name": "Sorbetes",
+        "emoji": "🍦",
+        "image": null,
+        "kid": "Street ice cream scooped from a painted wooden cart.",
+        "facts": [
+          "Vendors ring a little bell so kids know they are coming.",
+          "It was served at General Emilio Aguinaldo's presidential banquet in 1898."
+        ],
+        "sources": [
+          "https://guide.michelin.com/us/en/article/features/must-try-filipino-desserts-and-where-to-enjoy-them-in-the-philippines"
+        ]
+      },
+      {
+        "name": "Bibingka",
+        "emoji": "🥮",
+        "image": null,
+        "kid": "A soft rice cake baked on banana leaves, topped with salted egg, cheese, butter and coconut.",
+        "facts": [
+          "It is baked in a clay pot with hot coals both above and below.",
+          "Vendors sell it outside churches during Simbang Gabi, the nine dawn masses before Christmas."
+        ],
+        "sources": [
+          "https://www.sbs.com.au/food/article/its-worth-waking-up-at-4-30am-for-bibingka/9esqk74ra"
+        ]
+      },
+      {
+        "name": "Puto bumbong",
+        "emoji": "🍠",
+        "image": null,
+        "kid": "Purple sticky rice steamed in bamboo, topped with butter, coconut and brown sugar.",
+        "facts": [
+          "Its purple color traditionally comes from a dark purple rice called pirurutong.",
+          "It is steamed inside bamboo tubes and sold outside churches at Christmas."
+        ],
+        "sources": [
+          "https://www.atlasobscura.com/foods/puto-bumbong"
+        ]
+      },
+      {
+        "name": "Buko pie",
+        "emoji": "🥧",
+        "image": null,
+        "kid": "A pie filled with soft young coconut custard.",
+        "facts": [
+          "\"Buko\" means young coconut.",
+          "It is said to come from Los Baños in Laguna, where the Pahud sisters started what became Orient Buko Pie Bakeshop."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Buko_pie"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "360",
+    "name": "Indonesia",
+    "flag": "🇮🇩",
+    "lat": -2.5,
+    "lng": 118.0,
+    "tagline": "More than 17,000 islands",
+    "tapHint": "Indonesia is the long chain of islands along the equator, south of Malaysia.",
+    "treats": [
+      {
+        "name": "Dadar gulung",
+        "emoji": "🌯",
+        "image": null,
+        "kid": "A green pancake rolled around sweet coconut.",
+        "facts": [
+          "\"Dadar\" means omelet and \"gulung\" means rolled.",
+          "The filling is grated coconut cooked in palm sugar."
+        ],
+        "sources": [
+          "https://www.thejakartapost.com/culture/2022/03/29/twenties-uniquely-indonesian-desserts-worth-savoring.html"
+        ]
+      },
+      {
+        "name": "Kue putu",
+        "emoji": "🎋",
+        "image": null,
+        "kid": "A little steamed pandan rice cake with melted palm sugar inside.",
+        "facts": [
+          "It is traditionally steamed in bamboo tubes.",
+          "It is said to come from the old Mataram kingdom in Java."
+        ],
+        "sources": [
+          "https://www.thejakartapost.com/culture/2022/03/29/twenties-uniquely-indonesian-desserts-worth-savoring.html"
+        ]
+      },
+      {
+        "name": "Wajik",
+        "emoji": "🔷",
+        "image": null,
+        "kid": "A sticky, diamond-shaped sweet made of rice, sugar and coconut.",
+        "facts": [
+          "It dates back to the Majapahit era.",
+          "Its stickiness stands for couples sticking together."
+        ],
+        "sources": [
+          "https://www.thejakartapost.com/culture/2022/03/29/twenties-uniquely-indonesian-desserts-worth-savoring.html"
+        ]
+      },
+      {
+        "name": "Kue lumpur",
+        "emoji": "🧁",
+        "image": null,
+        "kid": "A soft little custard cake topped with raisins or coconut.",
+        "facts": [
+          "Its name means \"mud cake\".",
+          "It was inspired by Portugal's pastéis de nata egg tarts."
+        ],
+        "sources": [
+          "https://www.thejakartapost.com/culture/2022/03/29/twenties-uniquely-indonesian-desserts-worth-savoring.html"
+        ]
+      },
+      {
+        "name": "Es teler",
+        "emoji": "🥑",
+        "image": null,
+        "kid": "Shaved ice with jackfruit, avocado, coconut, grass jelly and sweet milk.",
+        "facts": [
+          "Yes, it has avocado in it!",
+          "It is believed to have been created in the 1960s."
+        ],
+        "sources": [
+          "https://www.thejakartapost.com/culture/2022/03/29/twenties-uniquely-indonesian-desserts-worth-savoring.html"
+        ]
+      },
+      {
+        "name": "Es pisang ijo",
+        "emoji": "🍌",
+        "image": null,
+        "kid": "A banana wrapped in green batter, served cold with sweet toppings.",
+        "facts": [
+          "Its name means \"green banana\".",
+          "It comes from Makassar."
+        ],
+        "sources": [
+          "https://www.thejakartapost.com/culture/2022/03/29/twenties-uniquely-indonesian-desserts-worth-savoring.html"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "626",
+    "name": "Timor-Leste",
+    "flag": "🇹🇱",
+    "lat": -8.8,
+    "lng": 125.8,
+    "small": true,
+    "tagline": "The eastern half of the island of Timor",
+    "tapHint": "Timor-Leste is the eastern half of a small island, just north of Australia.",
+    "treats": [
+      {
+        "name": "Bibingka (bibinka)",
+        "emoji": "🥥",
+        "image": null,
+        "kid": "A sweet, chewy layered coconut rice cake, cut into little squares.",
+        "facts": [
+          "It is grilled in layers.",
+          "It is listed as one of Timor-Leste's sweet dishes."
+        ],
+        "sources": [
+          "https://www.easttimorguide.com/food/",
+          "https://visiteasttimor.com/food-east-timor/",
+          "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste"
+        ],
+        "check": true
+      },
+      {
+        "name": "Pastel de nata",
+        "emoji": "🥧",
+        "image": null,
+        "kid": "A small, crisp egg custard tart.",
+        "facts": [
+          "It came to Timor-Leste with Portuguese influence.",
+          "It is a Portuguese pastry."
+        ],
+        "sources": [
+          "https://visiteasttimor.com/food-east-timor/",
+          "https://en.wikipedia.org/wiki/Cuisine_of_Timor-Leste"
+        ],
+        "check": true
+      }
+    ]
+  },
+  {
+    "id": "764",
+    "name": "Thailand",
+    "flag": "🇹🇭",
+    "lat": 15.5,
+    "lng": 101.0,
+    "labelLat": 16,
+    "labelLng": 100,
+    "tagline": "In the middle of mainland Southeast Asia",
+    "tapHint": "Thailand is in the middle of the mainland, between Myanmar and Cambodia.",
+    "treats": [
+      {
+        "name": "Khanom chan",
+        "emoji": "🍰",
+        "image": null,
+        "kid": "A soft, bouncy layer cake you can peel apart one layer at a time.",
+        "facts": [
+          "It was traditionally made with nine layers, for continual success.",
+          "It is steamed in big trays with rice flour, coconut and pandan."
+        ],
+        "sources": [
+          "https://www.sbs.com.au/food/article/a-peek-into-the-endless-world-of-thai-sweets/gxndcb7m3",
+          "https://guide.michelin.com/my/en/article/features/different-types-of-kueh-in-malaysia-and-singapore"
+        ]
+      },
+      {
+        "name": "Foi thong",
+        "emoji": "✨",
+        "image": null,
+        "kid": "Shiny golden threads of egg yolk cooked in sugar syrup.",
+        "facts": [
+          "Its name means \"golden egg strips\".",
+          "It is one of nine lucky Thai desserts often given at weddings."
+        ],
+        "sources": [
+          "https://www.nationalgeographic.com/travel/article/best-portuguese-food-in-bangkok"
+        ]
+      },
+      {
+        "name": "Luk chup",
+        "emoji": "🍓",
+        "image": null,
+        "kid": "Tiny mung bean sweets shaped and painted to look like little fruits.",
+        "facts": [
+          "They come from a Portuguese marzipan sweet.",
+          "Thai cooks used mung beans because almonds were not available."
+        ],
+        "sources": [
+          "https://www.nationalgeographic.com/travel/article/best-portuguese-food-in-bangkok",
+          "https://www.sbs.com.au/food/article/a-peek-into-the-endless-world-of-thai-sweets/gxndcb7m3"
+        ]
+      },
+      {
+        "name": "Khanom buang",
+        "emoji": "🌮",
+        "image": null,
+        "kid": "A thin crispy pancake folded over fluffy meringue.",
+        "facts": [
+          "It is sprinkled with golden egg threads.",
+          "It is sold from griddles at Bangkok street food spots."
+        ],
+        "sources": [
+          "https://www.sbs.com.au/food/article/a-peek-into-the-endless-world-of-thai-sweets/gxndcb7m3"
+        ]
+      },
+      {
+        "name": "Thong yip",
+        "emoji": "🌼",
+        "image": null,
+        "kid": "A golden egg-yolk sweet pinched into the shape of a flower.",
+        "facts": [
+          "It is one of the nine lucky Thai desserts.",
+          "Egg-yolk sweets like this were made popular by Maria Guyomar de Pinha, who grew up in the Portuguese settlement of the old capital, Ayutthaya."
+        ],
+        "sources": [
+          "https://www.nationalgeographic.com/travel/article/best-portuguese-food-in-bangkok"
+        ]
+      },
+      {
+        "name": "Khanom mo kaeng",
+        "emoji": "🟨",
+        "image": null,
+        "kid": "A thick coconut custard baked in a square tin.",
+        "facts": [
+          "It is most common in Phetchaburi province.",
+          "It is topped with crunchy fried onions."
+        ],
+        "sources": [
+          "https://www.sbs.com.au/food/article/a-peek-into-the-endless-world-of-thai-sweets/gxndcb7m3",
+          "https://www.nationalgeographic.com/travel/article/best-portuguese-food-in-bangkok"
+        ]
+      },
+      {
+        "name": "Khanom farang kudi chin",
+        "emoji": "🍞",
+        "image": null,
+        "kid": "A little Portuguese-style sponge cake from an old Bangkok neighborhood.",
+        "facts": [
+          "It has no butter, milk or yeast, because they were not available long ago.",
+          "Only three families still make it."
+        ],
+        "sources": [
+          "https://www.nationalgeographic.com/travel/article/best-portuguese-food-in-bangkok"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "458",
+    "name": "Malaysia",
+    "flag": "🇲🇾",
+    "lat": 4.0,
+    "lng": 108.0,
+    "labelLat": 5.4,
+    "labelLng": 101.2,
+    "tagline": "In two parts, split by the South China Sea",
+    "tapHint": "Malaysia is in two parts: the bottom of a long peninsula, and the top of the island of Borneo.",
+    "treats": [
+      {
+        "name": "Kek lapis Sarawak",
+        "emoji": "🌈",
+        "image": null,
+        "kid": "A layered cake from Sarawak with bright colors and twisty patterns inside.",
+        "facts": [
+          "It is an official Malaysian heritage food.",
+          "It is served at celebrations such as Hari Gawai and Hari Raya."
+        ],
+        "sources": [
+          "https://malaymail.com/news/life/2025/01/17/whats-in-this-years-heritage-foods-list-find-local-favourites-like-durian-aiskrim-malaysia-capati-and-kek-lapis-sarawak/163556"
+        ]
+      },
+      {
+        "name": "Aiskrim Malaysia",
+        "emoji": "🧊",
+        "image": null,
+        "kid": "Ice pops frozen in long plastic tubes.",
+        "facts": [
+          "Flavors include Milo, sirap bandung and asam boi.",
+          "It is an official Malaysian heritage food, loved by many generations."
+        ],
+        "sources": [
+          "https://malaymail.com/news/life/2025/01/17/whats-in-this-years-heritage-foods-list-find-local-favourites-like-durian-aiskrim-malaysia-capati-and-kek-lapis-sarawak/163556"
+        ]
+      },
+      {
+        "name": "Kuih talam",
+        "emoji": "🟩",
+        "image": null,
+        "kid": "A two-layer kuih with green pandan on the bottom and salty-sweet coconut cream on top.",
+        "facts": [
+          "The bottom layer is rice and mung bean flour.",
+          "The white top layer is lightly salted coconut cream."
+        ],
+        "sources": [
+          "https://timeout.com/kuala-lumpur/restaurants/ultimate-guide-to-malaysian-kuih"
+        ]
+      },
+      {
+        "name": "Tepung pelita",
+        "emoji": "🍃",
+        "image": null,
+        "kid": "Pandan and coconut custard steamed in a tiny banana-leaf cup.",
+        "facts": [
+          "It is a popular East Coast dessert.",
+          "It is an official Malaysian heritage food."
+        ],
+        "sources": [
+          "https://timeout.com/kuala-lumpur/restaurants/ultimate-guide-to-malaysian-kuih",
+          "https://malaymail.com/news/life/2025/01/17/whats-in-this-years-heritage-foods-list-find-local-favourites-like-durian-aiskrim-malaysia-capati-and-kek-lapis-sarawak/163556"
+        ]
+      },
+      {
+        "name": "Kuih bakar",
+        "emoji": "🌸",
+        "image": null,
+        "kid": "A baked pandan custard cake with a sesame-seed top.",
+        "facts": [
+          "It is also called kuih bakar kemboja.",
+          "That name comes from the flower-shaped bronze pans it is baked in."
+        ],
+        "sources": [
+          "https://timeout.com/kuala-lumpur/restaurants/ultimate-guide-to-malaysian-kuih"
+        ]
+      },
+      {
+        "name": "Kuih bingka ubi",
+        "emoji": "🍠",
+        "image": null,
+        "kid": "A baked cake made from grated tapioca root with coconut milk and pandan.",
+        "facts": [
+          "Kueh bengka is steamed, then baked, to get a golden-brown crust.",
+          "It came from the Banjarese people of southeast Kalimantan, Indonesia."
+        ],
+        "sources": [
+          "https://timeout.com/kuala-lumpur/restaurants/ultimate-guide-to-malaysian-kuih",
+          "https://guide.michelin.com/my/en/article/features/different-types-of-kueh-in-malaysia-and-singapore"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "702",
+    "name": "Singapore",
+    "flag": "🇸🇬",
+    "lat": 1.35,
+    "lng": 103.82,
+    "labelLat": 0.2,
+    "labelLng": 104.2,
+    "small": true,
+    "tagline": "A city that's also a country",
+    "tapHint": "Singapore is a tiny island at the very bottom tip of Malaysia.",
+    "treats": [
+      {
+        "name": "Ice kachang",
+        "emoji": "🍧",
+        "image": null,
+        "kid": "A mountain of shaved ice with syrup, corn, red beans and jelly hidden inside.",
+        "facts": [
+          "Its name means \"iced beans\" in Malay.",
+          "In the 1950s and 1960s it was a hand-shaped ice ball that people ate with their bare hands."
+        ],
+        "sources": [
+          "https://sg101.gov.sg/resources/connexionsg/icekachang/"
+        ]
+      },
+      {
+        "name": "Chendol",
+        "emoji": "🥣",
+        "image": null,
+        "kid": "Shaved ice with green pandan noodles, palm sugar and coconut milk.",
+        "facts": [
+          "The noodles get their green color from pandan leaves.",
+          "Some Singapore stalls top it with durian."
+        ],
+        "sources": [
+          "https://www.sg101.gov.sg/resources/connexionsg/chendol/"
+        ]
+      },
+      {
+        "name": "Kueh lapis",
+        "emoji": "🍰",
+        "image": null,
+        "kid": "A soft, chewy cake made of many colored layers.",
+        "facts": [
+          "Chinese Singaporeans call it jiu ceng gao, which means nine-layer cake.",
+          "Making 120 pieces once took four or five workers. Now a machine does it in about 90 minutes."
+        ],
+        "sources": [
+          "https://roots.gov.sg/ich-landing/ich/kueh",
+          "https://guide.michelin.com/my/en/article/features/different-types-of-kueh-in-malaysia-and-singapore"
+        ]
+      },
+      {
+        "name": "Ang ku kueh",
+        "emoji": "🐢",
+        "image": null,
+        "kid": "A red, tortoise-shaped rice cake filled with sweet mung beans.",
+        "facts": [
+          "Its name means \"red tortoise cake\".",
+          "The tortoise shape stands for long life, and it is served when a baby turns one month old."
+        ],
+        "sources": [
+          "https://roots.gov.sg/ich-landing/ich/kueh",
+          "https://guide.michelin.com/my/en/article/features/different-types-of-kueh-in-malaysia-and-singapore"
+        ]
+      },
+      {
+        "name": "Huat kueh",
+        "emoji": "🧁",
+        "image": null,
+        "kid": "A fluffy pink steamed cake that puffs up as it cooks.",
+        "facts": [
+          "\"Huat\" means \"to grow\" in Hokkien and sounds like \"to prosper\".",
+          "Its pink color stands for joy."
+        ],
+        "sources": [
+          "https://guide.michelin.com/my/en/article/features/different-types-of-kueh-in-malaysia-and-singapore"
+        ]
+      },
+      {
+        "name": "Pulut tai tai",
+        "emoji": "🔵",
+        "image": null,
+        "kid": "Blue-and-white sticky rice cake served with sweet kaya jam.",
+        "facts": [
+          "The blue comes from butterfly pea flowers.",
+          "\"Tai tai\" may come from a word meaning \"to press\", because the rice is pressed into a cake."
+        ],
+        "sources": [
+          "https://www.nparks.gov.sg/publications-resources/articles/what-s-in-singapore-s-sweet-treats",
+          "https://guide.michelin.com/my/en/article/features/different-types-of-kueh-in-malaysia-and-singapore"
+        ]
+      },
+      {
+        "name": "Pandan chiffon cake",
+        "emoji": "🎂",
+        "image": null,
+        "kid": "A tall, airy green cake flavored with pandan leaves.",
+        "facts": [
+          "Pandan is a plant that grows 1 to 5 meters tall.",
+          "If you keep picking its leaves, it stays a bush instead of growing into a tree."
+        ],
+        "sources": [
+          "https://www.nparks.gov.sg/publications-resources/articles/what-s-in-singapore-s-sweet-treats"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "096",
+    "name": "Brunei",
+    "flag": "🇧🇳",
+    "lat": 4.5,
+    "lng": 114.7,
+    "small": true,
+    "tagline": "A small country on the island of Borneo",
+    "tapHint": "Brunei is a tiny country on the north coast of the big island of Borneo.",
+    "treats": [
+      {
+        "name": "Kuih cincin",
+        "emoji": "🍩",
+        "image": null,
+        "kid": "A crunchy fried ring made with palm sugar and rice flour.",
+        "facts": [
+          "\"Cincin\" means \"ring\".",
+          "It is sweetened with both red palm sugar and brown sugar."
+        ],
+        "sources": [
+          "https://www.bruneitourism.com/local-delicacies/",
+          "https://en.wikipedia.org/wiki/Cincin"
+        ]
+      },
+      {
+        "name": "Penyaram",
+        "emoji": "🛸",
+        "image": null,
+        "kid": "A fried rice-flour cake shaped like a flying saucer.",
+        "facts": [
+          "Its nickname is \"kuih UFO\".",
+          "It was created by the Bruneian Malay and Bajau peoples."
+        ],
+        "sources": [
+          "https://www.bruneitourism.com/local-delicacies/"
+        ]
+      },
+      {
+        "name": "Seri muka",
+        "emoji": "🟢",
+        "image": null,
+        "kid": "Green pandan custard on top of a layer of coconut sticky rice.",
+        "facts": [
+          "Its name means \"pretty face cake\", even though it looks quite plain.",
+          "It is a common sight at Brunei's markets."
+        ],
+        "sources": [
+          "https://www.bruneitourism.com/local-delicacies/"
+        ]
+      },
+      {
+        "name": "Kueh pancut",
+        "emoji": "🟢",
+        "image": null,
+        "kid": "Chewy little pandan rice balls rolled in coconut, with melted palm sugar inside.",
+        "facts": [
+          "The palm sugar oozes out when you bite it.",
+          "Making it takes skillful hands so the filling does not leak."
+        ],
+        "sources": [
+          "https://www.bruneitourism.com/local-delicacies/"
+        ]
+      },
+      {
+        "name": "Selurut",
+        "emoji": "🍦",
+        "image": null,
+        "kid": "A soft, steamed rice cake shaped like a cone.",
+        "facts": [
+          "It is steamed inside a rolled-up coconut leaf.",
+          "It is made from rice and sago flour with a dash of coconut milk."
+        ],
+        "sources": [
+          "https://www.bruneitourism.com/local-delicacies/"
+        ]
+      },
+      {
+        "name": "Kueh koci",
+        "emoji": "🥟",
+        "image": null,
+        "kid": "A ping-pong-ball-sized rice dumpling with sweet coconut inside, wrapped in banana leaf.",
+        "facts": [
+          "It is steamed for about ten minutes.",
+          "Some versions are filled with sweet potato or crushed peanuts instead."
+        ],
+        "sources": [
+          "https://www.bruneitourism.com/local-delicacies/"
+        ]
+      },
+      {
+        "name": "Kueh kusoi",
+        "emoji": "🟤",
+        "image": null,
+        "kid": "A soft, dark caramel-colored steamed cake.",
+        "facts": [
+          "Bruneians sweeten it with gula anau, made from sago or nipah palm sap.",
+          "That sugar gives it its dark color and a nutty flavor."
+        ],
+        "sources": [
+          "https://www.bruneitourism.com/local-delicacies/"
+        ]
+      },
+      {
+        "name": "Wajid",
+        "emoji": "🍬",
+        "image": null,
+        "kid": "A dark, sticky rice sweet wrapped in leaves and pinned with a coconut-leaf skewer.",
+        "facts": [
+          "The dark brown color comes from coconut milk and sugar cooked into caramel.",
+          "The Temburong district version is especially sought after."
+        ],
+        "sources": [
+          "https://www.bruneitourism.com/local-delicacies/"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "104",
+    "name": "Myanmar",
+    "flag": "🇲🇲",
+    "lat": 21.0,
+    "lng": 96.0,
+    "labelLat": 22.5,
+    "labelLng": 95.5,
+    "tagline": "The largest country on the mainland",
+    "tapHint": "Myanmar is the westernmost country of the mainland, next to India and Bangladesh.",
+    "treats": [
+      {
+        "name": "Mont lone yay baw",
+        "emoji": "🍡",
+        "image": null,
+        "kid": "Sticky rice balls with palm sugar inside, boiled until they float, then rolled in coconut.",
+        "facts": [
+          "Its name means \"floating dough balls\". Families make them together for Thingyan, the Burmese New Year.",
+          "As a prank, some cooks hide a chili inside a few of the balls!"
+        ],
+        "sources": [
+          "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/16/floating-dough-balls-a-sweet-symbol-of-myanmar039s-thingyan",
+          "https://en.wikipedia.org/wiki/Mont_lone_yay_baw"
+        ]
+      },
+      {
+        "name": "Shwe yin aye",
+        "emoji": "🥥",
+        "image": null,
+        "kid": "A cold bowl of sweet coconut milk with sticky rice, sago, jelly and bread.",
+        "facts": [
+          "Its name means \"a golden, cool mind\", a treat that cools you down.",
+          "It is one of the traditional desserts of the Thingyan New Year festival."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Shwe_yin_aye",
+          "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/16/floating-dough-balls-a-sweet-symbol-of-myanmar039s-thingyan"
+        ]
+      },
+      {
+        "name": "Htoe mont",
+        "emoji": "🥜",
+        "image": null,
+        "kid": "A chewy sticky rice cake packed with raisins, cashews and coconut.",
+        "facts": [
+          "It is stirred the whole time it cooks, which makes it chewy like Turkish delight.",
+          "It is a famous treat from the city of Mandalay and a popular souvenir."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Htoe_mont"
+        ]
+      },
+      {
+        "name": "Bein mont",
+        "emoji": "🥞",
+        "image": null,
+        "kid": "A rice-flour pancake soaked in palm sugar syrup and topped with coconut and seeds.",
+        "facts": [
+          "Its name means \"poppy cake\", after the poppy seeds on top.",
+          "It is a popular street food."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bein_mont"
+        ]
+      },
+      {
+        "name": "Sanwin makin",
+        "emoji": "🍰",
+        "image": null,
+        "kid": "A rich semolina cake made with butter, coconut milk and poppy seeds.",
+        "facts": [
+          "It is made with semolina, condensed milk, butter and coconut milk.",
+          "Newer versions swap the semolina for potato or banana."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sanwin_makin"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "418",
+    "name": "Laos",
+    "flag": "🇱🇦",
+    "lat": 18.5,
+    "lng": 103.0,
+    "labelLat": 20,
+    "labelLng": 103,
+    "tagline": "The only country in Southeast Asia with no coast",
+    "tapHint": "Laos has no coast. It's tucked between Vietnam and Thailand.",
+    "treats": [
+      {
+        "name": "Khao niao mak muang",
+        "emoji": "🥭",
+        "image": null,
+        "kid": "Sticky rice with fresh mango and coconut.",
+        "facts": [
+          "Laos eats more sticky rice per person than any other country, about 171 kg a year.",
+          "Lao people call themselves \"children of sticky rice\"."
+        ],
+        "sources": [
+          "https://www.sbs.com.au/food/article/about-lao-food/tew8owdqu",
+          "https://en.wikipedia.org/wiki/Lao_cuisine",
+          "https://folklife.si.edu/magazine/forklife-children-of-sticky-rice"
+        ]
+      },
+      {
+        "name": "Lod xong",
+        "emoji": "🪱",
+        "image": null,
+        "kid": "Green, wiggly, worm-shaped rice jelly in coconut milk and palm sugar.",
+        "facts": [
+          "It is green and shaped like little worms.",
+          "The sweet sauce is coconut milk and melted palm sugar."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Lao_cuisine"
+        ]
+      },
+      {
+        "name": "Khao tom",
+        "emoji": "🍃",
+        "image": null,
+        "kid": "Sticky rice with banana and coconut, wrapped in a banana leaf and steamed.",
+        "facts": [
+          "It is given to monks as an offering at Buddhist temple festivals.",
+          "It is in a book of the old Lao royal family's favorite recipes, written by the king's own chef."
+        ],
+        "sources": [
+          "https://www.sbs.com.au/food/article/about-lao-food/tew8owdqu",
+          "https://en.wikipedia.org/wiki/Khao_tom"
+        ]
+      },
+      {
+        "name": "Khanom kok",
+        "emoji": "🍘",
+        "image": null,
+        "kid": "Little round griddle cakes made of rice, coconut milk and sugar.",
+        "facts": [
+          "They are cooked on a griddle.",
+          "Some are topped with fresh corn and spring onions."
+        ],
+        "sources": [
+          "https://www.sbs.com.au/food/article/about-lao-food/tew8owdqu",
+          "https://en.wikipedia.org/wiki/Lao_cuisine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "116",
+    "name": "Cambodia",
+    "flag": "🇰🇭",
+    "lat": 12.6,
+    "lng": 104.9,
+    "labelLat": 11.8,
+    "labelLng": 105.3,
+    "tagline": "Between Thailand, Laos and Vietnam",
+    "tapHint": "Cambodia sits between Thailand and Vietnam, just south of Laos.",
+    "treats": [
+      {
+        "name": "Num ansom chek",
+        "emoji": "🍌",
+        "image": null,
+        "kid": "A log of sticky rice with banana in the middle, wrapped in banana leaf and steamed.",
+        "facts": [
+          "It is made for Khmer New Year, Pchum Ben (Ancestors' Day) and weddings.",
+          "In 2019 Cambodia made a giant one that weighed 8,900 pounds!"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Num_ansom",
+          "https://www.cambodgemag.com/en/post/cambodia-gastronomy-some-desserts-in-local-cuisine"
+        ]
+      },
+      {
+        "name": "Num kom",
+        "emoji": "🔺",
+        "image": null,
+        "kid": "A little pyramid of banana leaf with a sticky rice cake inside, filled with coconut and palm sugar.",
+        "facts": [
+          "It is wrapped in banana leaves in the shape of a pyramid.",
+          "It is one of Cambodia's most important traditional cakes, made for festivals and weddings."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Num_kom"
+        ]
+      },
+      {
+        "name": "Kralan",
+        "emoji": "🎋",
+        "image": null,
+        "kid": "Sticky rice, beans and coconut milk roasted inside a bamboo tube.",
+        "facts": [
+          "It roasts over a fire for about 90 minutes.",
+          "It is often eaten at Khmer New Year and Chinese New Year."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kralan"
+        ]
+      },
+      {
+        "name": "Num plae ai",
+        "emoji": "⚪",
+        "image": null,
+        "kid": "Chewy rice balls with a palm sugar center, rolled in coconut.",
+        "facts": [
+          "\"Plae\" means \"fruit\" in Khmer.",
+          "They are traditionally served in little bowls made of banana leaves."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Num_plae_ai"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "704",
+    "name": "Vietnam",
+    "flag": "🇻🇳",
+    "lat": 16.0,
+    "lng": 107.5,
+    "labelLat": 13,
+    "labelLng": 108.6,
+    "tagline": "Long and S-shaped, along the east coast",
+    "tapHint": "Vietnam is the long, S-shaped country along the east coast of the mainland.",
+    "treats": [
+      {
+        "name": "Chè sương sa hạt lựu",
+        "emoji": "🥤",
+        "image": null,
+        "kid": "A tall glass layered with red beans, green pandan jelly and mung beans, topped with ice and coconut cream.",
+        "facts": [
+          "It is called the \"rainbow dessert\".",
+          "It is layered in a tall glass so you can see every color."
+        ],
+        "sources": [
+          "https://www.vietnam.travel/in/things-to-do/15-dreamy-desserts-try-vietnam"
+        ]
+      },
+      {
+        "name": "Chè trôi nước",
+        "emoji": "🍡",
+        "image": null,
+        "kid": "Soft rice balls with mung bean inside, in warm ginger syrup with sesame and coconut cream.",
+        "facts": [
+          "The filling is sweet mung bean paste.",
+          "It is eaten on special occasions."
+        ],
+        "sources": [
+          "https://www.vietnam.travel/in/things-to-do/15-dreamy-desserts-try-vietnam"
+        ]
+      },
+      {
+        "name": "Kem chuối",
+        "emoji": "🍌",
+        "image": null,
+        "kid": "Frozen banana wrapped in coconut milk, peanuts and coconut.",
+        "facts": [
+          "The Michelin Guide calls it \"purely Vietnamese\".",
+          "Bananas are covered in coconut milk, topped with peanuts and coconut, then frozen."
+        ],
+        "sources": [
+          "https://guide.michelin.com/vn/en/article/dining-out/6-vietnamese-desserts-where-to-find-them-michelin-guide"
+        ]
+      },
+      {
+        "name": "Bánh bò nướng",
+        "emoji": "🍯",
+        "image": null,
+        "kid": "A soft, spongy coconut cake full of tiny air holes, like honeycomb.",
+        "facts": [
+          "Its English name is \"honeycomb cake\" because of its air pockets.",
+          "It first came from southern China, and Vietnam made it its own."
+        ],
+        "sources": [
+          "https://guide.michelin.com/vn/en/article/dining-out/6-vietnamese-desserts-where-to-find-them-michelin-guide"
+        ]
+      },
+      {
+        "name": "Chè bưởi",
+        "emoji": "🍲",
+        "image": null,
+        "kid": "A sweet soup with chewy bits of pomelo peel, mung beans and coconut milk.",
+        "facts": [
+          "It is made from the white inside of pomelo peel, soaked in salt water to take away the bitterness.",
+          "The Michelin Guide calls it the \"crown jewel\" of sweet soups."
+        ],
+        "sources": [
+          "https://guide.michelin.com/vn/en/article/dining-out/6-vietnamese-desserts-where-to-find-them-michelin-guide"
+        ]
+      },
+      {
+        "name": "Chè khúc bạch",
+        "emoji": "🍮",
+        "image": null,
+        "kid": "Cubes of milky jelly in sweet lychee syrup with almonds and ice.",
+        "facts": [
+          "The jelly is cut into checkerboard cubes.",
+          "It is believed to have started in the Chinese community of Ho Chi Minh City."
+        ],
+        "sources": [
+          "https://guide.michelin.com/vn/en/article/dining-out/6-vietnamese-desserts-where-to-find-them-michelin-guide",
+          "https://www.vietnam.travel/in/things-to-do/15-dreamy-desserts-try-vietnam"
+        ]
+      },
+      {
+        "name": "Chuối nếp nướng",
+        "emoji": "🍢",
+        "image": null,
+        "kid": "A banana wrapped in sticky rice and grilled until golden, with coconut milk and peanuts.",
+        "facts": [
+          "It is grilled over hot coals.",
+          "It is sliced and drizzled with warm coconut milk."
+        ],
+        "sources": [
+          "https://guide.michelin.com/vn/en/article/dining-out/6-vietnamese-desserts-where-to-find-them-michelin-guide"
+        ]
+      }
+    ]
+  }
+]

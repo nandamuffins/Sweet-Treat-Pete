@@ -19,10 +19,10 @@ export function Progress({ quiz }) {
       </div>
       <div className="treat-slots">
         {ids.map((id) => {
-          const won = (quiz.answered[id] || 0) >= byId[id].questions.length;
+          const won = (quiz.answered[id] || 0) >= 2;
           return (
-            <span key={id} className={`slot-mini${won ? ' won' : ''}`} title={byId[id].treat.name}>
-              {won ? byId[id].treat.emoji : '?'}
+            <span key={id} className={`slot-mini${won ? ' won' : ''}`} title={byId[id].name}>
+              {won ? byId[id].flag : '?'}
             </span>
           );
         })}

@@ -1,21 +1,22 @@
-import { LEGS, byId } from '../game/content.js';
+import { LEGS, byId, treatByName } from '../game/content.js';
 import { Button, Confetti, TreatArt } from '../components/ui.jsx';
 
-export default function LegDone({ legIdx, count, total, allDone, onNext, onShelf }) {
+export default function LegDone({ legIdx, done, count, total, allDone, onNext, onShelf }) {
   const leg = LEGS[legIdx];
   const next = LEGS[legIdx + 1];
+  const won = leg.countries.filter((id) => done[id]).map((id) => treatByName(byId[id], done[id]));
   return (
     <div className="screen screen-fade leg-done">
       <Confetti />
       <h2 className="big">Leg {legIdx + 1} complete!</h2>
       <div className="plus-one">
-        You won {leg.countries.length} treats for Pete's café · {count}/{total}
+        You won {won.length} treats for Pete's café · {count}/{total}
       </div>
       <div className="won-row">
-        {leg.countries.map((id, i) => (
-          <div key={id} className="won-treat" style={{ animationDelay: `${i * 0.15}s` }}>
-            <TreatArt country={byId[id]} size={leg.countries.length > 3 ? 72 : 90} />
-            <div className="won-name">{byId[id].treat.name}</div>
+        {won.map((t, i) => (
+          <div key={t.name} className="won-treat" style={{ animationDelay: `${i * 0.15}s` }}>
+            <TreatArt treat={t} size={won.length > 3 ? 72 : 90} />
+            <div className="won-name">{t.name}</div>
           </div>
         ))}
       </div>

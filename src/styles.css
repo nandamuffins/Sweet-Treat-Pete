@@ -230,3 +230,72 @@ h1, h2 { margin: 0; }
 .shelf .slot { min-height: 84px; }
 .shelf .shelf-grid { grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .shelf .slot { font-size: 12px; padding: 6px 4px; }
+
+/* ---------- Art slots ---------- */
+.pete img, .treat-art img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.treat-art-card { width: 100%; aspect-ratio: 1 / 0.8; height: auto; border-radius: 16px; font-size: 44px; }
+.treat-art-fill {
+  position: absolute; inset: 0; border-radius: 0; border: 0; font-size: 96px;
+  background: radial-gradient(circle at 50% 40%, #fff, #ffe7b8 70%, #ffd98c);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px;
+  animation: fade-in 0.25s ease;
+}
+.art-label { font-size: 12px; font-weight: 700; color: #a17a3d; }
+.flag { font-family: 'Apple Color Emoji', 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; }
+
+/* ---------- Country sheet ---------- */
+.sheet-sub { font-weight: 800; font-size: 15px; margin-top: 2px; }
+.treat-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.treat-card {
+  display: flex; flex-direction: column; gap: 6px; padding: 0; border: 0; background: none; text-align: left;
+  font-weight: 800; font-size: 15px;
+}
+
+/* ---------- Treat page (mobile) and side panel (desktop) ---------- */
+.treat-page { position: absolute; z-index: 6; display: flex; flex-direction: column; background: var(--cream); animation: fade-in 0.2s ease; }
+.treat-v-page { inset: 0; }
+.treat-v-panel { top: 0; right: 0; bottom: 0; width: 400px; border-left: 1px solid var(--line); box-shadow: -8px 0 24px rgba(0, 0, 0, 0.2); }
+.treat-scroll { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; }
+.treat-hero-wrap { position: relative; height: min(46vh, 380px); }
+.treat-v-panel .treat-hero-wrap { height: 240px; margin: 0 18px; border-radius: 18px; overflow: hidden; }
+.icon-btn {
+  flex: none; width: 48px; height: 48px; border-radius: 14px; border: 2px solid var(--ink); background: #fff;
+  font-size: 22px; font-weight: 800; line-height: 1; display: grid; place-items: center;
+}
+.map-btn { position: absolute; z-index: 2; top: calc(14px + env(safe-area-inset-top)); left: 16px; }
+.locator {
+  position: absolute; z-index: 2; top: calc(14px + env(safe-area-inset-top)); right: 16px; padding: 6px 6px 4px; border-radius: 12px;
+  background: #fff; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); display: flex; flex-direction: column; align-items: center;
+  font-size: 10px; font-weight: 800; color: var(--red);
+}
+.locator svg { display: block; border-radius: 6px; }
+.locator path { stroke: #fff; stroke-width: 0.3; }
+.locator path.other { fill: #e3e3e3; }
+.locator path.sea { fill: #f3d58c; }
+.locator path.here { fill: var(--red); }
+.locator .here-ring { fill: none; stroke: var(--red); stroke-width: 1.2; }
+.pager { display: flex; justify-content: center; gap: 6px; padding: 12px 0 4px; }
+.pager button { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 4px; background: #d8cfc2; transition: width 0.2s; }
+.pager button.on { width: 24px; background: var(--ink); }
+.treat-body { padding: 8px 22px 24px; display: flex; flex-direction: column; gap: 8px; }
+.treat-kicker { font-size: 13px; font-weight: 700; color: var(--muted); }
+.treat-title { font-size: 30px; }
+.treat-bar {
+  flex: none; display: flex; align-items: center; gap: 12px; padding: 12px 18px calc(12px + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line); background: var(--cream);
+}
+.bar-note { flex: 1; font-size: 14px; color: var(--muted); font-weight: 600; }
+.btn-dark { flex: 1; width: auto; background: var(--ink); color: #fff; min-height: 50px; font-size: 17px; }
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 18px; }
+.panel-kicker { font-size: 13px; font-weight: 700; color: var(--muted); }
+.panel-head .icon-btn { width: 40px; height: 40px; font-size: 18px; }
+
+/* Desktop: the globe and the pick UI live to the left of the panel. */
+.panel-open .screen.pick { right: 400px; }
+.panel-open .topbar { right: 400px; }
+
+/* Notes */
+.note-country { font-size: 14px; margin-bottom: 8px; }
+.note-treat { display: flex; gap: 10px; align-items: flex-start; margin-top: 6px; font-size: 14px; }
+.note-kid { color: var(--muted); }
+.stamp-treat { line-height: 1.25; }

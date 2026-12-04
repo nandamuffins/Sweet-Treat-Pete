@@ -34,7 +34,7 @@ function useWindowSize() {
  * mode: 'intro' | 'pick' | 'learn' | 'tap' | 'won' | 'shelf'
  */
 const GlobeView = forwardRef(function GlobeView(
-  { mode, legIds, doneIds, visitedIds, focusId, flash, arcs, onCountryTap, onOceanTap },
+  { mode, legIds, doneIds, visitedIds, focusId, flash, arcs, rightInset = 0, onCountryTap, onOceanTap },
   ref,
 ) {
   const { w, h } = useWindowSize();
@@ -45,7 +45,7 @@ const GlobeView = forwardRef(function GlobeView(
     [],
   );
   const quiz = mode === 'tap';
-  const interactive = mode === 'pick' || mode === 'tap';
+  const interactive = mode === 'pick' || mode === 'tap' || rightInset > 0;
 
   const capColor = (f) => {
     if (flash && flash.id === f.id) return flash.kind === 'right' ? COLORS.right : COLORS.wrong;
@@ -97,10 +97,10 @@ const GlobeView = forwardRef(function GlobeView(
   };
 
   return (
-    <div className={`globe-wrap mode-${mode}`}>
+    <div className={`globe-wrap mode-${mode}`} style={{ right: rightInset }}>
       <Globe
         ref={ref}
-        width={w}
+        width={w - rightInset}
         height={h}
         backgroundColor="#0b1d3a"
         globeMaterial={material}

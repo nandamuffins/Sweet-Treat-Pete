@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { COUNTRIES, LEGS, byId } from '../game/content.js';
+import { COUNTRIES, LEGS, byId, treatByName } from '../game/content.js';
 import { Button, Confetti, PeteSays, TreatArt } from '../components/ui.jsx';
 
-export default function Shelf({ done, visited, allDone, onOpen, onGlobe, onReset }) {
+export default function Shelf({ done, visited, allDone, onGlobe, onReset }) {
   const [open, setOpen] = useState(null);
-  const left = COUNTRIES.length - done.size;
+  const left = COUNTRIES.length - Object.keys(done).length;
 
   const share = async () => {
     const text = "I collected all 11 Southeast Asian treats for Pete's café! 🧁";
@@ -23,7 +23,7 @@ export default function Shelf({ done, visited, allDone, onOpen, onGlobe, onReset
       <PeteSays>
         {allDone
           ? 'Every shelf is full! Thank you for helping me. Happy holidays!'
-          : done.size === 0
+          : left === COUNTRIES.length
             ? 'My shelves are empty. Visit the countries on each leg, then win their treats!'
             : `Yum! ${left} more ${left === 1 ? 'treat' : 'treats'} to find.`}
       </PeteSays>
@@ -35,10 +35,11 @@ export default function Shelf({ done, visited, allDone, onOpen, onGlobe, onReset
           <div className="shelf-grid">
             {leg.countries.map((id) => {
               const c = byId[id];
-              return done.has(id) ? (
-                <button key={id} type="button" className="slot filled" onClick={() => setOpen(c)}>
-                  <TreatArt country={c} size={44} />
-                  <span>{c.treat.name}</span>
+              const t = done[id] && treatByName(c, done[id]);
+              return t ? (
+                <button key={id} type="button" className="slot filled" onClick={() => setOpen({ c, t })}>
+                  <TreatArt treat={t} size={44} />
+                  <span>{t.name}</span>
                 </button>
               ) : (
                 <div key={id} className="slot empty">
@@ -62,18 +63,18 @@ export default function Shelf({ done, visited, allDone, onOpen, onGlobe, onReset
       {open && (
         <div className="modal" onClick={() => setOpen(null)}>
           <div className="modal-card" onClick={(e) => e.stopPropagation()}>
-            <TreatArt country={open} size={90} />
-            <h2>{open.treat.name}</h2>
-            <div className="tagline">from {open.name}</div>
+            <TreatArt treat={open.t} size={90} />
+            <h2>{open.t.name}</h2>
+            <div className="tagline">
+              from {open.c.flag} {open.c.name}
+            </div>
             <ul className="facts">
-              {open.facts.map((f) => (
+              <li>{open.t.kid}</li>
+              {open.t.facts.map((f) => (
                 <li key={f}>{f}</li>
               ))}
             </ul>
             <Button onClick={() => setOpen(null)}>Close</Button>
-            <button type="button" className="link small" onClick={() => onOpen(open.id)}>
-              See it on the globe
-            </button>
           </div>
         </div>
       )}

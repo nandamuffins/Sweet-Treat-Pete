@@ -3,11 +3,12 @@ import { Button, PeteSays } from '../components/ui.jsx';
 
 const HOW = [
   { icon: '🌏', title: 'Spin the globe', text: 'Drag to spin and pinch to zoom. The glowing countries are in Southeast Asia.' },
-  { icon: '📖', title: 'Learn a treat', text: 'Visit every glowing country on this leg of the trip. Each one has a famous dessert and two fun facts.' },
+  { icon: '📖', title: 'Learn a treat', text: 'Visit every glowing country on this leg of the trip. Each one has 2 treats to discover, with fun facts.' },
   { icon: '🧁', title: 'Win it for Pete', text: 'Then it’s quiz time! Answer questions about the countries you visited to send their treats to Pete’s café. Wrong answers get a hint, so keep trying!' },
 ];
 
-export default function Intro({ onStart }) {
+export default function Intro({ canResume, legName, legNumber, onResume, onNew }) {
+  const onStart = onNew;
   const [how, setHow] = useState(null);
   return (
     <div className="screen screen-solid intro">
@@ -22,7 +23,18 @@ export default function Intro({ onStart }) {
         My café shelves are empty! Let's fly to Southeast Asia. We'll visit a few countries at a time, then you win their treats in a quiz.
       </PeteSays>
       <div className="spacer" />
-      <Button onClick={onStart}>Let's fly! ✈️</Button>
+      {canResume ? (
+        <>
+          <Button onClick={onResume}>
+            Resume trip · Leg {legNumber}, {legName.toLowerCase()}
+          </Button>
+          <Button variant="secondary" onClick={onNew}>
+            Start a new trip
+          </Button>
+        </>
+      ) : (
+        <Button onClick={onNew}>Let's fly! ✈️</Button>
+      )}
       <button type="button" className="link" onClick={() => setHow(0)}>
         How to play
       </button>
@@ -41,7 +53,7 @@ export default function Intro({ onStart }) {
             {how < HOW.length - 1 ? (
               <Button onClick={() => setHow(how + 1)}>Next</Button>
             ) : (
-              <Button onClick={() => { setHow(null); onStart(); }}>Got it, let's fly!</Button>
+              <Button onClick={() => setHow(null)}>Got it!</Button>
             )}
           </div>
         </div>

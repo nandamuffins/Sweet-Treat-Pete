@@ -1,9 +1,11 @@
-// Placeholder UI pieces. Swap Pete and the art for the designer's assets later.
+// Shared UI pieces. Art comes from src/art (placeholders until the final art lands).
+import { PETE } from '../art/index.js';
 
 export function Pete({ size = 72, mood = 'happy' }) {
+  const src = PETE[mood] || PETE.happy;
   return (
     <div className={`pete pete-${mood}`} style={{ width: size, height: size, fontSize: size * 0.5 }} aria-label="Pete">
-      🧑‍🍳
+      {src ? <img src={src} alt="" /> : '🧑‍🍳'}
     </div>
   );
 }
@@ -58,10 +60,21 @@ export function Confetti({ pieces = 40 }) {
   );
 }
 
-export function TreatArt({ country, size = 140 }) {
+// Treat illustration slot: shows treat.image when set, otherwise a placeholder.
+export function TreatArt({ treat, size = 140, shape = 'circle' }) {
+  const style = shape === 'fill' ? undefined : { width: size, height: size, fontSize: size * 0.45 };
   return (
-    <div className="treat-art" style={{ width: size, height: size, fontSize: size * 0.45 }}>
-      <span>{country.treat.emoji}</span>
+    <div className={`treat-art treat-art-${shape}`} style={style}>
+      {treat.image ? <img src={treat.image} alt={treat.name} /> : <span aria-hidden>{treat.emoji}</span>}
+      {shape === 'fill' && !treat.image && <span className="art-label">Treat illustration: {treat.name}</span>}
     </div>
+  );
+}
+
+export function Flag({ country }) {
+  return (
+    <span className="flag" aria-hidden>
+      {country.flag}
+    </span>
   );
 }

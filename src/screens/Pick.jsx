@@ -11,7 +11,7 @@ export function LegDots({ ids, isOn }) {
   );
 }
 
-export default function Pick({ leg, legIdx, done, visited, allDone, ready, message, onPick, onQuizTime }) {
+export default function Pick({ leg, legIdx, doneIds: done, visited, allDone, ready, message, onPick, onQuizTime }) {
   const seen = (id) => visited.has(id) || done.has(id);
   const seenCount = leg.countries.filter(seen).length;
   const next = leg.countries.find((id) => !seen(id));

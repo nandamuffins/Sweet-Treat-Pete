@@ -1,0 +1,394 @@
+[
+  {
+    "id": "764",
+    "name": "Thailand",
+    "lat": 15.5,
+    "lng": 101.0,
+    "tagline": "Southeast Asia · shaped a bit like an elephant's head",
+    "treat": {
+      "name": "Khanom chan",
+      "emoji": "🍰",
+      "what": "layered cake"
+    },
+    "facts": [
+      "Khanom chan is a soft, chewy cake made of many thin layers stacked on top of each other.",
+      "It traditionally has 9 layers, because 9 is a lucky number in Thailand."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "How many layers does khanom chan traditionally have?",
+        "options": [
+          "9",
+          "3",
+          "12",
+          "100"
+        ],
+        "answer": 0,
+        "hint": "It's a lucky number in Thailand, one less than ten."
+      },
+      {
+        "type": "tap",
+        "hint": "Thailand is in the middle of the mainland, between Myanmar and Cambodia."
+      }
+    ],
+    "labelLat": 16,
+    "labelLng": 100
+  },
+  {
+    "id": "704",
+    "name": "Vietnam",
+    "lat": 16.0,
+    "lng": 107.5,
+    "tagline": "Southeast Asia · long and S-shaped",
+    "treat": {
+      "name": "Chè ba màu",
+      "emoji": "🥤",
+      "what": "three-color dessert"
+    },
+    "facts": [
+      "Chè ba màu means \"three-color dessert\": layers of beans, green jelly and coconut milk over ice.",
+      "In Vietnam, \"chè\" is the name for lots of sweet soups, puddings and drinks."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "What does \"ba màu\" mean?",
+        "options": [
+          "Three colors",
+          "Three spoons",
+          "Cold drink",
+          "Rainbow ice"
+        ],
+        "answer": 0,
+        "hint": "Count the layers in the glass!"
+      },
+      {
+        "type": "tap",
+        "hint": "Vietnam is the long, S-shaped country along the east coast of the mainland."
+      }
+    ],
+    "labelLat": 13,
+    "labelLng": 108.6
+  },
+  {
+    "id": "608",
+    "name": "Philippines",
+    "lat": 12.5,
+    "lng": 122.5,
+    "tagline": "Southeast Asia · more than 7,000 islands",
+    "treat": {
+      "name": "Halo-halo",
+      "emoji": "🍨",
+      "what": "shaved ice sundae"
+    },
+    "facts": [
+      "\"Halo-halo\" means \"mix-mix\" in Tagalog, so you stir it all up before you eat it.",
+      "It's shaved ice piled with sweet beans, fruit, leche flan and purple ube."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "What does \"halo-halo\" mean?",
+        "options": [
+          "Hello-hello",
+          "Mix-mix",
+          "Cold-cold",
+          "Sweet-sweet"
+        ],
+        "answer": 1,
+        "hint": "You stir it all together before you eat it!"
+      },
+      {
+        "type": "tap",
+        "hint": "It's a chain of islands east of Vietnam."
+      }
+    ]
+  },
+  {
+    "id": "360",
+    "name": "Indonesia",
+    "lat": -2.5,
+    "lng": 118.0,
+    "tagline": "Southeast Asia · more than 17,000 islands",
+    "treat": {
+      "name": "Klepon",
+      "emoji": "🟢",
+      "what": "sweet rice balls"
+    },
+    "facts": [
+      "Klepon are chewy green rice balls filled with palm sugar that melts and bursts when you bite.",
+      "They get their green color from pandan leaves and are rolled in grated coconut."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "What's hiding inside a klepon?",
+        "options": [
+          "Chocolate",
+          "Red bean paste",
+          "Melted palm sugar",
+          "Ice cream"
+        ],
+        "answer": 2,
+        "hint": "It's sweet and runny, and it bursts out when you bite!"
+      },
+      {
+        "type": "tap",
+        "hint": "Indonesia is the huge chain of islands along the equator, south of Malaysia."
+      }
+    ]
+  },
+  {
+    "id": "458",
+    "name": "Malaysia",
+    "lat": 4.0,
+    "lng": 108.0,
+    "labelLat": 5.4,
+    "labelLng": 101.2,
+    "tagline": "Southeast Asia · split across the sea into two parts",
+    "treat": {
+      "name": "Cendol",
+      "emoji": "🍧",
+      "what": "iced coconut dessert"
+    },
+    "facts": [
+      "Cendol is shaved ice with coconut milk, palm sugar syrup and wiggly green jelly noodles colored with pandan leaf.",
+      "It's loved in Singapore, Indonesia and Thailand too, and it's perfect on a hot day."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "What gives cendol's jelly noodles their green color?",
+        "options": [
+          "Spinach",
+          "Green tea",
+          "Lime",
+          "Pandan leaf"
+        ],
+        "answer": 3,
+        "hint": "It's a sweet-smelling leaf used in lots of Southeast Asian desserts."
+      },
+      {
+        "type": "tap",
+        "hint": "Malaysia is in two parts: the bottom of a long peninsula, and the top of the island of Borneo."
+      }
+    ]
+  },
+  {
+    "id": "702",
+    "name": "Singapore",
+    "lat": 1.35,
+    "lng": 103.82,
+    "small": true,
+    "tagline": "Southeast Asia · a city that's also a country",
+    "treat": {
+      "name": "Ice kacang",
+      "emoji": "🌈",
+      "what": "rainbow shaved ice"
+    },
+    "facts": [
+      "Ice kacang is a mountain of shaved ice drizzled with bright syrups, hiding sweet red beans and jelly.",
+      "\"Kacang\" means \"beans\" in Malay, one of Singapore's four official languages."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "What does \"kacang\" mean?",
+        "options": [
+          "Mountain",
+          "Beans",
+          "Rainbow",
+          "Ice"
+        ],
+        "answer": 1,
+        "hint": "They're the sweet red surprise hidden under the ice."
+      },
+      {
+        "type": "tap",
+        "hint": "Singapore is a tiny island at the very bottom tip of Malaysia."
+      }
+    ],
+    "labelLat": 0.2,
+    "labelLng": 104.2
+  },
+  {
+    "id": "116",
+    "name": "Cambodia",
+    "lat": 12.6,
+    "lng": 104.9,
+    "tagline": "Southeast Asia · home of the temples of Angkor Wat",
+    "treat": {
+      "name": "Num ansom chek",
+      "emoji": "🍌",
+      "what": "banana sticky rice cake"
+    },
+    "facts": [
+      "Num ansom chek is sticky rice with a banana in the middle, wrapped in a banana leaf and steamed.",
+      "\"Chek\" means \"banana\" in Khmer, Cambodia's language."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "What fruit is hiding inside num ansom chek?",
+        "options": [
+          "Mango",
+          "Coconut",
+          "Banana",
+          "Pineapple"
+        ],
+        "answer": 2,
+        "hint": "\"Chek\" is the Khmer word for this long yellow fruit."
+      },
+      {
+        "type": "tap",
+        "hint": "Cambodia sits between Thailand and Vietnam, just south of Laos."
+      }
+    ],
+    "labelLat": 11.8,
+    "labelLng": 105.3
+  },
+  {
+    "id": "418",
+    "name": "Laos",
+    "lat": 18.5,
+    "lng": 103.0,
+    "tagline": "Southeast Asia · the only country here with no coast",
+    "treat": {
+      "name": "Khao niao mamuang",
+      "emoji": "🥭",
+      "what": "mango sticky rice"
+    },
+    "facts": [
+      "Sweet sticky rice is soaked in coconut milk and served with slices of ripe mango. Thailand loves it too!",
+      "Laos is the only country in Southeast Asia that doesn't touch the sea."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "Laos is the only country in Southeast Asia with no…",
+        "options": [
+          "Mountains",
+          "Coast",
+          "Rivers",
+          "Rice"
+        ],
+        "answer": 1,
+        "hint": "You can't go to the beach in Laos!"
+      },
+      {
+        "type": "tap",
+        "hint": "Laos has no coast. It's tucked between Vietnam and Thailand."
+      }
+    ],
+    "labelLat": 20,
+    "labelLng": 103
+  },
+  {
+    "id": "104",
+    "name": "Myanmar",
+    "lat": 21.0,
+    "lng": 96.0,
+    "tagline": "Southeast Asia · the biggest country on the mainland",
+    "treat": {
+      "name": "Mont lone yay paw",
+      "emoji": "🍡",
+      "what": "floating rice balls"
+    },
+    "facts": [
+      "These are sticky rice balls with a lump of palm sugar inside, topped with grated coconut.",
+      "Families make them together for Thingyan, the water festival that welcomes the new year."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "When do families make mont lone yay paw together?",
+        "options": [
+          "A snow festival",
+          "The first day of school",
+          "Thingyan, the water festival",
+          "Halloween"
+        ],
+        "answer": 2,
+        "hint": "It's a festival where everyone splashes water!"
+      },
+      {
+        "type": "tap",
+        "hint": "Myanmar is the westernmost country of mainland Southeast Asia, next to India and Bangladesh."
+      }
+    ],
+    "labelLat": 22.5,
+    "labelLng": 95.5
+  },
+  {
+    "id": "096",
+    "name": "Brunei",
+    "lat": 4.5,
+    "lng": 114.7,
+    "small": true,
+    "tagline": "Southeast Asia · a small country on the island of Borneo",
+    "treat": {
+      "name": "Kuih cincin",
+      "emoji": "🍪",
+      "what": "crunchy ring snack"
+    },
+    "facts": [
+      "\"Cincin\" means \"ring\" in Malay. These crunchy, deep-fried snacks are shaped like rings.",
+      "Brunei shares the big island of Borneo with Malaysia and Indonesia."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "What does \"cincin\" mean?",
+        "options": [
+          "Ring",
+          "Rice",
+          "Moon",
+          "Sweet"
+        ],
+        "answer": 0,
+        "hint": "Look at the shape of the snack!"
+      },
+      {
+        "type": "tap",
+        "hint": "Brunei is a tiny country on the north coast of the big island of Borneo."
+      }
+    ]
+  },
+  {
+    "id": "626",
+    "name": "Timor-Leste",
+    "lat": -8.8,
+    "lng": 125.8,
+    "small": true,
+    "tagline": "Southeast Asia · one of the world's newest countries",
+    "treat": {
+      "name": "Bibingka",
+      "emoji": "🥥",
+      "what": "coconut rice cake",
+      "draft": true
+    },
+    "facts": [
+      "Bibingka is a soft cake made with rice flour and coconut milk.",
+      "Timor-Leste became its own country in 2002, and shares the island of Timor with Indonesia."
+    ],
+    "questions": [
+      {
+        "type": "mc",
+        "q": "Which country shares the island of Timor with Timor-Leste?",
+        "options": [
+          "Australia",
+          "Philippines",
+          "Indonesia",
+          "Malaysia"
+        ],
+        "answer": 2,
+        "hint": "It's the giant island country all around it."
+      },
+      {
+        "type": "tap",
+        "hint": "Timor-Leste is the eastern half of a small island, just north of Australia."
+      }
+    ]
+  }
+]

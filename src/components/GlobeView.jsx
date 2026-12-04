@@ -38,14 +38,21 @@ const GlobeView = forwardRef(function GlobeView(
   ref,
 ) {
   const { w, h } = useWindowSize();
+  // Always call the latest handlers (the globe library can hold on to old ones).
   const tapRef = useRef(onCountryTap);
   tapRef.current = onCountryTap;
+  const oceanRef = useRef(onOceanTap);
+  oceanRef.current = onOceanTap;
+  const interactiveRef = useRef(false);
   const material = useMemo(
     () => new THREE.MeshPhongMaterial({ color: '#2f78c4', shininess: 8 }),
     [],
   );
   const quiz = mode === 'tap';
   const interactive = mode === 'pick' || mode === 'tap' || rightInset > 0;
+  interactiveRef.current = interactive;
+  const onPolygonClick = useMemo(() => (f) => interactiveRef.current && tapRef.current(f.id), []);
+  const onGlobeClick = useMemo(() => () => interactiveRef.current && oceanRef.current(), []);
 
   const capColor = (f) => {
     if (flash && flash.id === f.id) return flash.kind === 'right' ? COLORS.right : COLORS.wrong;
@@ -114,8 +121,8 @@ const GlobeView = forwardRef(function GlobeView(
         polygonAltitude={altitude}
         polygonsTransitionDuration={250}
         polygonLabel={() => ''}
-        onPolygonClick={interactive ? (f) => onCountryTap(f.id, f.properties.name) : undefined}
-        onGlobeClick={interactive ? () => onOceanTap() : undefined}
+        onPolygonClick={onPolygonClick}
+        onGlobeClick={onGlobeClick}
         arcsData={arcs}
         arcColor={(a) => a.color}
         arcStroke={0.8}

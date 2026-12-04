@@ -89,7 +89,11 @@ export default function App() {
     const finished = Object.fromEntries(
       Object.entries(done).filter(([id]) => LEGS[legOf[id]].countries.every((c) => c in done)),
     );
-    localStorage.setItem(STORAGE_KEY, JSON.stringify({ active: hasTrip, rotation, done: finished }));
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({ active: hasTrip, rotation, done: finished }));
+    } catch {
+      /* storage unavailable: the trip just won't be saved */
+    }
   }, [done, rotation, hasTrip]);
 
   // Test hook: lets automated playtests find a country on screen.
@@ -171,7 +175,13 @@ export default function App() {
   };
 
   const openTreat = (id, p = 0) => {
-    if (screenRef.current !== 'treat') history.pushState({ stp: 'treat' }, '');
+    if (screenRef.current !== 'treat') {
+      try {
+        history.pushState({ stp: 'treat' }, '');
+      } catch {
+        /* history unavailable (some embedded viewers) */
+      }
+    }
     setCountryId(id);
     setPage(p);
     go('treat');
